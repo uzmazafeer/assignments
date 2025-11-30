@@ -1,0 +1,319 @@
+   body { font-family: Arial; padding: 20px; }
+    .hidden { display: none; }
+    .box { border: 1px solid #ccc; padding: 20px; width: 350px; border-radius: 10px; }
+    button { padding: 10px 15px; margin-top: 10px; }
+    .question-box { border: 1px solid #ddd; padding: 15px; margin-bottom: 15px; border-radius: 5px; }
+
+
+    /* Center the box */
+    #homeScreen {
+        width: 400px;
+        margin: 120px auto;
+        padding: 40px;
+        text-align: center;
+        background: #ffffff;
+        border-radius: 15px;
+        box-shadow: 0px 0px 20px rgba(0,0,0,0.1);
+        animation: fadeIn 0.5s ease-in-out;
+    }
+
+    /* Buttons */
+    #homeScreen button {
+        width: 80%;
+        padding: 14px;
+        margin: 10px 0;
+        border: none;
+        border-radius: 30px;
+        font-size: 18px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    /* Start Survey Button */
+    #homeScreen button:nth-child(1) {
+        background: #04b755;
+        color: white;
+    }
+    #homeScreen button:nth-child(1):hover {
+        background: #039e4c;
+        transform: scale(1.05);
+    }
+
+    /* Admin Panel Button */
+    #homeScreen button:nth-child(2) {
+        background: #007bff;
+        color: white;
+    }
+    #homeScreen button:nth-child(2):hover {
+        background: #0066d9;
+        transform: scale(1.05);
+    }
+
+    /* Fade-in Animation */
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    } 
+    /* Hide elements with the hidden class */
+  .hidden {
+      display: none;
+  }
+
+  /* Container styling */
+  #registerPage {
+      max-width: 400px;
+      margin: 50px auto;
+      padding: 30px;
+      background-color: #f7f9fc;
+      border: 1px solid #e0e0e0;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      font-family: 'Arial', sans-serif;
+  }
+
+  #registerPage h3 {
+      margin-bottom: 25px;
+      color: #333;
+  }
+
+  #registerPage input {
+      width: 90%;
+      padding: 12px 15px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 16px;
+      transition: border-color 0.3s, box-shadow 0.3s;
+  }
+
+  #registerPage input:focus {
+      border-color: #007bff;
+      box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+      outline: none;
+  }
+
+  #registerPage button {
+      width: 45%;
+      padding: 12px;
+      margin: 10px 5px;
+      border: none;
+      border-radius: 8px;
+      background-color: #007bff;
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s, transform 0.2s;
+  }
+
+  #registerPage button:hover {
+      background-color: #0056b3;
+      transform: translateY(-2px);
+  }
+
+  #registerPage button:nth-child(5) {
+      background-color: #6c757d;
+  }
+
+  #registerPage button:nth-child(5):hover {
+      background-color: #5a6268;
+  }
+
+
+   /* Hide elements with the hidden class */
+  .hidden {
+      display: none;
+  }
+
+  /* Login page container */
+  #loginPage {
+      max-width: 400px;
+      margin: 50px auto;
+      padding: 30px;
+      background-color: #f0f4f8;
+      border: 1px solid #dfe3e8;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      font-family: 'Arial', sans-serif;
+  }
+
+  #loginPage h3 {
+      margin-bottom: 25px;
+      color: #222;
+  }
+
+  #loginPage input {
+      width: 90%;
+      padding: 12px 15px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 16px;
+      transition: border-color 0.3s, box-shadow 0.3s;
+  }
+
+  #loginPage input:focus {
+      border-color: #28a745;
+      box-shadow: 0 0 5px rgba(40, 167, 69, 0.5);
+      outline: none;
+  }
+
+  #loginPage button {
+      width: 95%;
+      padding: 12px;
+      margin-top: 15px;
+      border: none;
+      border-radius: 8px;
+      background-color: #28a745;
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s, transform 0.2s;
+  }
+
+  #loginPage button:hover {
+      background-color: #1e7e34;
+      transform: translateY(-2px);
+  }
+  /* Hide elements with hidden class */
+  .hidden {
+      display: none;
+  }
+
+  /* Admin Login container */
+  #adminLoginPage {
+      max-width: 400px;
+      margin: 60px auto;
+      padding: 35px;
+      background: linear-gradient(135deg, #2c3e50, #34495e);
+      color: #fff;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+      text-align: center;
+      font-family: 'Arial', sans-serif;
+  }
+
+  #adminLoginPage h3 {
+      margin-bottom: 25px;
+      font-size: 24px;
+      letter-spacing: 1px;
+  }
+
+  #adminLoginPage input {
+      width: 90%;
+      padding: 12px 15px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      transition: box-shadow 0.3s;
+  }
+
+  #adminLoginPage input:focus {
+      outline: none;
+      box-shadow: 0 0 8px rgba(255, 255, 255, 0.7);
+  }
+
+  #adminLoginPage button {
+      width: 95%;
+      padding: 12px;
+      margin-top: 15px;
+      border: none;
+      border-radius: 8px;
+      background-color: #e74c3c;
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s, transform 0.2s;
+  }
+
+  #adminLoginPage button:hover {
+      background-color: #c0392b;
+      transform: translateY(-2px);
+  }
+
+
+  /* Hide elements with hidden class */
+  .hidden {
+      display: none;
+  }
+
+  /* Admin Dashboard container */
+  #adminDashboard {
+      max-width: 800px;
+      margin: 50px auto;
+      padding: 30px;
+      background-color: #f4f6f8;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+      font-family: 'Arial', sans-serif;
+      color: #333;
+  }
+
+  #adminDashboard h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #2c3e50;
+  }
+
+  #adminDashboard h3 {
+      margin-top: 25px;
+      margin-bottom: 15px;
+      color: #34495e;
+  }
+
+  #adminDashboard input {
+      width: 80%;
+      padding: 10px 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 16px;
+      transition: border-color 0.3s, box-shadow 0.3s;
+  }
+
+  #adminDashboard input:focus {
+      border-color: #007bff;
+      box-shadow: 0 0 6px rgba(0, 123, 255, 0.5);
+      outline: none;
+  }
+
+  #adminDashboard button {
+      padding: 10px 20px;
+      margin-top: 10px;
+      margin-bottom: 15px;
+      border: none;
+      border-radius: 8px;
+      background-color: #007bff;
+      color: #fff;
+      font-size: 15px;
+      cursor: pointer;
+      transition: background-color 0.3s, transform 0.2s;
+  }
+
+  #adminDashboard button:hover {
+      background-color: #0056b3;
+      transform: translateY(-2px);
+  }
+
+  #allUsersBox {
+      margin-top: 20px;
+      padding: 15px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      background-color: #fff;
+      max-height: 300px;
+      overflow-y: auto;
+  }
+
+  /* Optional: style individual user items */
+  #allUsersBox .userItem {
+      padding: 8px 10px;
+      border-bottom: 1px solid #eee;
+  }
+
+  #allUsersBox .userItem:last-child {
+      border-bottom: none;
+  }
+
